@@ -12,7 +12,7 @@ abstract class NoteRoomDatabase : RoomDatabase(){
     companion object{
         @Volatile
         private var INSTANCE: NoteRoomDatabase? = null
-        
+
         @JvmStatic
         fun getDatabase(context: Context): NoteRoomDatabase{
             if (INSTANCE == null) {
