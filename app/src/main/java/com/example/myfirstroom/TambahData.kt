@@ -5,8 +5,11 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.myfirstroom.database.NoteRoomDatabase
 
 class TambahData : AppCompatActivity() {
+    val DB = NoteRoomDatabase.getDatabase(this)
+    
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -17,4 +20,6 @@ class TambahData : AppCompatActivity() {
             insets
         }
     }
+
+
 }
